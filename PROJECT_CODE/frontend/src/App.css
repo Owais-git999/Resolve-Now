@@ -1,0 +1,432 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* MAIN APP */
+.App {
+  max-width: 100%;
+  background-color: #e8f0f7; /* Light professional background */
+}
+
+/* NAVIGATION */
+ul {
+  display: flex;
+  list-style: none;
+  flex-direction: row;
+  justify-content: space-evenly;
+}
+
+.nav-item p {
+  cursor: pointer;
+  font-size: 15px;
+  margin-top: 2px;
+  color: #0d47a1; /* modern navy */
+  font-weight: 500;
+}
+
+.nav-item p:hover {
+  color: #1976d2; /* brighter blue on hover */
+}
+
+/* CONTAINER */
+.container {
+  margin: 10px;
+}
+
+/* HOME PAGE */
+.home-container {
+  width: 100vw;
+  height: 88vh;
+  display: flex;
+}
+
+.left-side,
+.right-side {
+  width: 50%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.left-side img {
+  width: 120%;
+  height: 70%;
+}
+
+/* TEXT STYLES */
+span {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.f-letter {
+  font-size: 3em;
+  color: #0d47a1;
+}
+
+.s-letter {
+  font-size: 1.5em;
+  color: #1565c0;
+}
+
+.t-letter {
+  font-size: 1.2em;
+  color: #1e88e5;
+}
+
+/* BUTTONS */
+.register {
+  border-radius: 30px;
+  background-color: #1565c0;  /* modern blue */
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  transition: 0.3s;
+}
+
+.register:hover {
+  background-color: #0d47a1;
+}
+
+/* FORM */
+.container .form {
+  height: 100%;
+  width: auto;
+}
+
+/* DATA BOX */
+.data {
+  width: auto;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid #b0bec5;
+  padding: 10px;
+  border-radius: 8px;
+  background: white;
+}
+
+/* COMPLAINT BOX */
+.complaint-box {
+  margin-top: 10px;
+  width: 100%;
+  position: relative;
+}
+
+.compliant-form {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%);
+  padding: 15px;
+  border-radius: 8px;
+  background: white;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+/* CHAT SYSTEM */
+.grid-container {
+  display: grid;
+  grid-template-columns: 4fr 1fr;
+  gap: 2rem;
+}
+
+.chat-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.chat-container h1 {
+  font-size: 22px;
+  text-align: center;
+  margin-bottom: 20px;
+  color: #0d47a1;
+}
+
+.message-window {
+  flex: 1;
+  overflow-x: auto;
+  padding: 10px;
+  width: 100%;
+  max-height: 200px;
+  background: #fafafa;
+  border-radius: 8px;
+}
+
+.message {
+  background-color: #e3f2fd;
+  padding: 8px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  color: #0d47a1;
+}
+
+/* INPUT BOX */
+.input-container {
+  display: flex;
+  align-items: center;
+  padding: 12px;
+}
+
+.input-container textarea {
+  flex: 1;
+  padding: 6px;
+  margin-right: 5px;
+  border: 1px solid #90caf9;
+  border-radius: 5px;
+  background-color: #ffffff;
+  font-size: 14px;
+}
+
+.input-container button {
+  padding: 6px 12px;
+  color: white;
+  background-color: #1976d2;
+  font-size: 12px;
+  border: none;
+  border-radius: 15px;
+  transition: 0.2s ease-in-out;
+}
+
+.input-container button:hover {
+  background-color: #0d47a1;
+}
+
+/* COMMON */.footer-container {
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  padding: 25px 0;
+  margin-top: 80px;
+}
+
+.footer-title {
+  color: #ffffff;
+  font-size: 1.2rem;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.footer-year {
+  color: rgba(255, 255, 255, 0.75);
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.footer-container:hover {
+  opacity: 0.95;
+}
+
+.accordian, .body {
+  min-height: 70vh;
+}
+
+/* MOBILE */
+@media screen and (max-width: 480px) {
+  .chat-container {
+    height: auto;
+  }
+}
+/* Home Page Styling */
+.home-container {
+  margin-top: 60px;
+  min-height: 70vh;
+  display: flex;
+  gap: 40px;
+}
+
+.hero-image {
+  width: 100%;
+  max-width: 430px;
+  border-radius: 12px;
+}
+
+.f-letter {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.s-letter,
+.t-letter {
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: #444;
+}
+
+.hero-button {
+  background-color: #007bff;
+  border: none;
+  padding: 12px 24px;
+  font-size: 1rem;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.hero-button:hover {
+  background-color: #0056d2;
+  transform: translateY(-2px);
+}
+
+/* Navbar UI */
+.navbar-nav .nav-link {
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #00c6ff !important;
+}
+/* Login Page */
+.login-section {
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f6f6f8;
+  padding: 30px;
+}
+
+.login-card {
+  background: white;
+  padding: 35px;
+  width: 100%;
+  max-width: 430px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+.login-card h2 {
+  color: #1a1a1a;
+}
+
+.form-group label {
+  font-weight: 500;
+  color: #333;
+}
+
+.form-control {
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.form-control:focus {
+  border-color: #007bff;
+  box-shadow: none;
+}
+
+.btn-primary {
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 8px;
+}
+/* SignUp Page */
+.signup-section {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f6f6f8;
+  padding: 40px;
+}
+
+.signup-card {
+  background: white;
+  padding: 35px;
+  width: 100%;
+  max-width: 430px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+.signup-card h2 {
+  color: #1a1a1a;
+}
+
+.form-group label {
+  font-weight: 500;
+  color: #333;
+}
+
+.form-control {
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.form-control:focus {
+  border-color: #007bff;
+  box-shadow: none;
+}
+
+.custom-dropdown {
+  background: #f8f9fa !important;
+  color: #333 !important;
+  border-radius: 8px !important;
+  padding: 10px !important;
+  border: 1px solid #ccc !important;
+}
+
+.custom-dropdown:hover,
+.custom-dropdown:focus {
+  background: #eef0f3 !important;
+}
+
+.btn-primary {
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 8px;
+}
+/* ---- COMPLAINT FORM PRO UI ---- */
+
+.complaint-box {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.complaint-form-ui {
+  width: 70%;
+  border-radius: 12px;
+  padding: 30px;
+  background: linear-gradient(145deg, #1f1f1f, #2b2b2b);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+}
+
+.input-ui {
+  border-radius: 10px;
+  padding: 10px;
+  background-color: #f1f1f1;
+  transition: 0.3s ease;
+}
+
+.input-ui:focus {
+  background-color: white;
+  transform: scale(1.02);
+  box-shadow: 0 0 8px rgba(0, 180, 0, 0.6);
+}
+
+.textarea-ui {
+  height: 120px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  background-color: #f1f1f1;
+}
+
+.submit-btn-ui {
+  width: 200px;
+  padding: 10px;
+  font-size: 17px;
+  font-weight: bold;
+  border-radius: 10px;
+  transition: 0.3s ease;
+}
+
+.submit-btn-ui:hover {
+  background-color: #28a745;
+  transform: scale(1.05);
+}
