@@ -1,41 +1,141 @@
-# complaint-registry
-# ComplaintCare - Online Complaint Registration & Management System
+# 🌟 Resolve-Now – Online Complaint Registration & Management System
 
-## Project Overview
-ComplaintCare is a web application that allows users to register complaints, track their status, and provides admin/agent dashboards for managing complaints efficiently.
+Resolve-Now is a full-stack web application designed to streamline the process of registering, tracking, and resolving complaints.  
+The system enables users to submit complaints, while admins and agents efficiently manage and process them through dedicated dashboards.
 
-## Features
-- User registration & login
-- Submit complaints with details
-- Track complaint status
-- Admin/Agent dashboards for complaint management
-- Responsive UI using React.js
-- Backend API powered by Node.js and Express.js
-- Data storage using MongoDB
+---
 
-## Tech Stack
-- **Frontend:** React.js, Bootstrap, MDB UI Kit
-- **Backend:** Node.js, Express.js
-- **Database:** MongoDB
-- **Version Control:** Git & GitHub
+## 📌 Team Details
 
-## Setup Instructions
+Team ID : LTVIP2026TMIDS83119
+Team Size : 4 Members
+Team Leader : Owais Mohammed
+Team Member : G. Mahidhar Reddy
+Team Member : Hari Prasad
+Team Member : Krishna Vamsi Kulli
 
-### Prerequisites
-- Node.js & npm installed
-- MongoDB installed and running
 
-### Installation
+---
+
+## 📖 Project Overview
+
+Resolve-Now provides a user-friendly interface for registering complaints and a management system for resolving them efficiently.  
+It improves transparency, reduces long wait times, and enhances service satisfaction by creating a structured workflow between users, agents, and admins.
+
+---
+
+## 🚀 Key Features
+
+### 👤 User Features
+- Register & login securely  
+- File new complaints with complete details  
+- Track complaint progress/status  
+- View history of submitted complaints  
+
+### 🛠 Admin Features
+- View all complaints  
+- Assign complaints to agents  
+- Manage system users  
+- Update and close complaints  
+
+### 👨‍🔧 Agent Features
+- View assigned complaints  
+- Update status & add notes  
+- Resolve complaints efficiently  
+
+---
+
+## 🛠 Tech Stack
+
+| Layer        | Technology |
+|--------------|------------|
+| Frontend     | React.js, Bootstrap, MDB UI Kit |
+| Backend      | Node.js, Express.js |
+| Database     | MongoDB (local/Atlas) |
+| Styling      | CSS, Bootstrap |
+| Tools        | Git, GitHub, VS Code, Postman |
+
+---
+
+## 📦 Project Structure
+
+Resolve-Now/
+│
+├── PROJECT_CODE/
+│ ├── frontend/ # React app (UI)
+│ └── backend/ # Node + Express API
+│
+├── PROJECT_DOCS/ # Documentation, screenshots, reports
+│
+├── PROJECTS_VIDEO/ # Demo video file
+│
+└── README.md
+
+---
+
+## ⚙️ Installation & Setup Instructions
+
+### 📌 Prerequisites
+Install the following before running the project:
+
+- Node.js & npm  
+- MongoDB  
+- Git  
+- VS Code  
+
+---
+
+## ▶️ Run the Project
+
+### 🖥 Frontend Setup
 ```bash
-# Clone the repository
-git clone https://github.com/Mahidhar-git/complaint-registery.git
-
-# Frontend
-cd complaint-registery/frontend
+cd PROJECT_CODE/frontend
 npm install
 npm start
 
-# Backend
-cd ../backend
+Runs on:
+http://localhost:3000
+
+🛠 Backend Setup
+cd PROJECT_CODE/backend
 npm install
 npm start
+Backend runs on:
+
+http://localhost:8000
+```
+
+📚 Documentation Included (PROJECT_DOCS)
+Project Description
+Architecture Diagram
+Data Flow & Workflow
+Screenshots
+API Endpoints
+ER Diagram
+Final Report
+---
+
+## Project Demonstration Video
+🔗 **Video Link:**  
+https://drive.google.com/file/d/1QLay3XW4TIPoJibuDHhmqOphWN8HsDdg/view?usp=sharing
+
+---
+🤝 Contributors
+👤 Owais Mohammed – Team Leader  
+👤 G. Mahidhar Reddy – Developer  
+👤 Hari Prasad – Developer  
+👤 Krishna Vamsi Kulli – Developer
+
+---
+
+📝 License
+This project is created for SmartInternz Virtual Internship Program – 2026.
+Use restricted to project evaluation & academic purposes.
+
+---
+
+⭐ Acknowledgements
+SmartInternz Mentor Team
+MongoDB Community
+React & Node.js Open Source Contributors
+Our project team for successful collaboration
